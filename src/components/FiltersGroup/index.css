@@ -1,0 +1,128 @@
+.filters-group-container {
+  /* FIX: Make the entire filter group sticky on the page */
+  position: sticky;
+  top: 20px; /* The distance from the top where it will stick */
+
+  /* FIX: Allow the filter group to scroll internally if its content is too tall */
+  height: calc(100vh - 40px); /* Adjusts height based on the viewport */
+  overflow-y: auto; /* Adds a scrollbar ONLY if the content overflows */
+  padding-right: 10px; /* Add some padding so the scrollbar doesn't hug the content */
+}
+
+/* Optional: Custom scrollbar styling for a cleaner look */
+.filters-group-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.filters-group-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.filters-group-container::-webkit-scrollbar-thumb {
+  background-color: #475569;
+  border-radius: 4px;
+}
+
+.search-input-container {
+  display: flex;
+  align-items: center;
+  background-color: transparent;
+  border-radius: 8px;
+  border: 1px solid #7e858e;
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+
+.search-input {
+  background-color: transparent;
+  color: white;
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  outline: none;
+  flex-grow: 1;
+  padding-left: 16px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  padding-right: 16px;
+}
+
+.search-button-container {
+  background-color: #475569;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 10px 20px;
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+  margin: 0px;
+}
+
+.search-icon {
+  color: white;
+  width: 15px;
+  height: 15px;
+}
+
+.horizontal-line {
+  border: none;
+  border-top: 1px solid #475569;
+  margin: 20px 0;
+}
+
+.employment-type-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.employment-type-heading {
+  color: white;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.employment-type-list-container {
+  list-style-type: none;
+  padding: 0px;
+  margin: 0px;
+}
+
+.employee-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.check-label {
+  color: white;
+  margin-left: 10px;
+  font-size: 14px;
+  cursor: pointer; /* Improves user experience */
+}
+
+.salary-range-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.salary-range-heading {
+  color: white;
+  font-weight: 500;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.salary-range-list-container {
+  list-style-type: none;
+  padding: 0px;
+  margin: 0px;
+}
+
+.salary-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}

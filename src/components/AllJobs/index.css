@@ -1,0 +1,234 @@
+.all-jobs-container {
+  background-color: #000000;
+  padding: 80px;
+  display: flex;
+  flex-direction: column; /* Start with column for mobile */
+  gap: 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .all-jobs-container {
+    flex-direction: row; /* Switch to row for desktop */
+    align-items: flex-start;
+  }
+}
+
+.side-bar-container {
+  width: 100%; /* Full width on mobile */
+}
+
+@media screen and (min-width: 768px) {
+  .side-bar-container {
+    width: 25%;
+    /* FIX: Make the sidebar sticky */
+    position: sticky;
+    top: 20px; /* The distance from the top where it will stick */
+    /* FIX: Set height and allow internal scrolling if content is too tall */
+    height: calc(100vh - 40px); /* Adjusts height based on viewport */
+    overflow-y: auto; /* Adds a scrollbar ONLY if needed */
+  }
+}
+
+/* Optional: You can add custom scrollbar styles for a cleaner look */
+.side-bar-container::-webkit-scrollbar {
+  width: 8px;
+}
+
+.side-bar-container::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.side-bar-container::-webkit-scrollbar-thumb {
+  background-color: #475569;
+  border-radius: 4px;
+}
+
+.profile-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/profile-bg.png');
+  background-size: cover;
+  padding: 25px;
+  border-radius: 25px;
+  min-height: 200px;
+}
+
+.profile-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.profile-name {
+  color: #ffffff;
+  font-family: 'Roboto', sans-serif;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+.profile-description {
+  font-family: 'Roboto', sans-serif;
+  color: #f1f5f9;
+  font-weight: normal;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+.hr-line {
+  border: 1px solid #475569;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.text {
+  color: white;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.check-boxes-container,
+.radio-button-container {
+  list-style: none;
+  padding-left: 0;
+}
+
+.li-container {
+  margin-bottom: 12px;
+}
+
+.input {
+  width: 16px;
+  height: 16px;
+  margin-right: 10px;
+}
+
+.label {
+  color: #f1f5f9;
+  font-size: 16px;
+}
+
+.radio {
+  width: 16px;
+  height: 16px;
+  margin-right: 10px;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 200px;
+}
+
+.failure-button-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 200px;
+}
+
+.failure-img-button-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.failure-img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+}
+
+.failure-button {
+  color: white;
+  background-color: #4f46e5;
+  border: 0;
+  border-radius: 5px;
+  padding: 8px 16px;
+  width: 100px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.jobs-container {
+  width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .jobs-container {
+    width: 73%;
+  }
+}
+
+.jobs-failure-button-container {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.failure-heading,
+.no-jobs-heading {
+  color: white;
+  text-align: center;
+}
+
+.failure-paragraph,
+.no-jobs-description {
+  color: #cbd5e1;
+  text-align: center;
+}
+
+.search-container {
+  display: flex;
+  width: 100%;
+  max-width: 450px;
+  margin-bottom: 24px;
+}
+
+.search-input {
+  background-color: transparent;
+  border: 1px solid #475569;
+  border-right: none;
+  height: 40px;
+  flex-grow: 1;
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+  padding-left: 16px;
+  font-size: 16px;
+  color: white;
+  outline: none;
+}
+
+.search-button {
+  height: 40px;
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+  width: 50px;
+  cursor: pointer;
+  border: 1px solid #475569;
+  background-color: #2c364c;
+}
+
+.search-icon {
+  color: white;
+  font-size: 20px;
+}
+
+.no-jobs-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.no-jobs-img {
+  max-width: 400px;
+  width: 100%;
+  height: auto;
+}
+
+.ul-job-items-container {
+  list-style-type: none;
+  padding-left: 0;
+}

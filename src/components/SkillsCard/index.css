@@ -1,0 +1,34 @@
+/* Styles for the individual skill card (the <li> element) */
+.skill-card {
+  display: flex;
+  align-items: center;
+  background-color: #f0f0f0; /* A light grey background */
+  border-radius: 12px;
+  padding: 16px;
+  margin: 8px; /* Adds space around each card */
+  width: 200px; /* A fixed width for each card */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+  transition:
+    transform 0.2s ease-in-out,
+    box-shadow 0.2s ease-in-out;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px); /* Lifts the card on hover */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Styles for the skill's logo or image */
+.skill-image {
+  width: 50px;
+  height: 50px;
+  margin-right: 16px; /* Space between the image and the name */
+}
+
+/* Styles for the skill's name */
+.skill-name {
+  color: #333; /* Dark grey text for readability */
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0; /* Removes default paragraph margin */
+}
